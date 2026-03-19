@@ -9,6 +9,8 @@ from sklearn.metrics.pairwise import cosine_similarity
 import numpy as np
 import tensorflow as tf
 
+import utils.transport
+import utils.session
 app = FastAPI()
 BACKEND = os.environ.get("BACKEND_URL", "http://localhost:3001")
 products = []

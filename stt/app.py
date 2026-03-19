@@ -49,6 +49,8 @@ def transcribe(req: TranscribeRequest):
 def tts(req: TTSRequest):
     from gtts import gTTS
     import io, base64
+import utils.transport
+import utils.session
     tts = gTTS(text=req.text, lang="es")
     buf = io.BytesIO()
     tts.write_to_fp(buf)
